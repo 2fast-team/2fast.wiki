@@ -1,0 +1,3 @@
+The password for encryption is stored in [Microsoft Windows Credential Manager](https://support.microsoft.com/en-us/windows/accessing-credential-manager-1b5c916a-6a16-889f-8581-fc16e8165ac0). An entry is created with "Project2FA", which presents the hash ([SHA512 - Wikipedia](https://en.wikipedia.org/wiki/SHA-2)) of the password of the key. In order to display the password, you have to authenticate yourself with your user account.
+
+If you have forgotten the password and are on another device, there is no way to reset or view the password for the encrypted file.
