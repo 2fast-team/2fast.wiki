@@ -5,11 +5,11 @@ Version | {PackageFamilyName}
 Beta | 38343JanPhilippWeber.2fastBeta_nxr4mypqfqb9c 
 Live | 8343JanPhilippWeber.2fastTwoFactorAuthenticatorSu_nxr4mypqfqb9c
 
-Several [variables](https://learn.microsoft.com/en-us/windows/client-management/mdm/enterprisemodernappmanagement-csp#userappmanagementappstorepackagefamilynameappsettingpolicysettingvalue) are available for configuration:
+Several [variables](https://learn.microsoft.com/en-us/windows/client-management/mdm/enterprisemodernappmanagement-csp#userappmanagementappstorepackagefamilynameappsettingpolicysettingvalue) are available for configuration and are entered as format chr (string):
 
 Key | Value
 --- | --- 
-Description |
+Description | The generated keys can be hidden with the settings
 Name | UseHiddenTOTP
 Vaild values | true or false
 
@@ -21,7 +21,7 @@ OMA-URI
 
 Key | Value
 --- | --- 
-Description |
+Description | The setting can be used to activate/deactivate a user-defined NTP server for time synchronisation for the generation of TOTP-based keys
 Name | UseNTPServerCorrection
 Vaild values | true or false
 
@@ -32,7 +32,7 @@ OMA-URI
 
 Key | Value
 --- | --- 
-Description |
+Description | A user-defined NTP server (URL) can be set with the settings
 Name | NTPServerString
 Vaild values | NTP server url
 
@@ -43,7 +43,7 @@ OMA-URI
 
 Key | Value
 --- | --- 
-Description |
+Description | The setting activates or deactivates Windows Hello (if available)
 Name | ActivateWindowsHello
 Vaild values | true or false
 
@@ -55,7 +55,7 @@ OMA-URI
 
 Key | Value
 --- | --- 
-Description |
+Description | The setting activates or deactivates automatic logout after inactivity
 Name | UseAutoLogout
 Vaild values | true or false
 
@@ -67,9 +67,9 @@ OMA-URI
 
 Key | Value
 --- | --- 
-Description |
-Name | UseAutoLogout
-Vaild values | 1 to 30
+Description | The setting is used to configure the minutes for automatic logout
+Name | AutoLogoutMinutes
+Vaild values | 5 to 25
 
 OMA-URI
 ```
