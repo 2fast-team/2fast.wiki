@@ -34,7 +34,7 @@ Key | Value
 --- | --- 
 Description | A user-defined NTP server (URL) can be set with the settings
 Name | NTPServerString
-Vaild values | NTP server url
+Vaild values | NTP server URL
 
 OMA-URI
 ```
@@ -74,4 +74,15 @@ Vaild values | 5 to 25
 OMA-URI
 ```
 ./User/Vendor/MSFT/EnterpriseModernAppManagement/AppManagement/AppStore/{PackageFamilyName}/AppSettingPolicy/AutoLogoutMinutes
+```
+
+Key | Value
+--- | --- 
+Description | The setting sets a customised image for the login page
+Name | LoginScreenWallpaper
+Vaild values | wallpaper URL
+
+OMA-URI
+```
+./User/Vendor/MSFT/EnterpriseModernAppManagement/AppManagement/AppStore/{PackageFamilyName}/AppSettingPolicy/LoginScreenWallpaper
 ```
