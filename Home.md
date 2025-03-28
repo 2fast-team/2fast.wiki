@@ -10,4 +10,4 @@
 3. [How to install .msix package](https://github.com/2fast-team/2fast/wiki/How-to-install-.msix-package)
 4. [Open (error) log via cmd](https://github.com/2fast-team/2fast/wiki/Open-(error)-log-via-cmd)
 5. [View password for encryption on local device](https://github.com/2fast-team/2fast/wiki/View-password-for-encryption-on-local-device)
-
+6. [Add 2fast authenticator for Microsoft account (Entra ID / Azure AD)](https://github.com/2fast-team/2fast/wiki/Add-2fast-authenticator-for-Microsoft-account-(Entra-ID-Azure-AD))
